@@ -25,3 +25,7 @@
 2. Coduri de bare și coduri QR (`pagina2.html`)
 
 Aplicația din `pagina3.html`: o colecție de produse scanate, fiecare cu o notă de la 1 la 10.
+
+## Declarația de utilizare a instrumentelor AI
+Am folosit Claude pentru alegerea temei, structura README-ului și a paginii
+index.html, explicații și o primă variantă a textelor din index.html.
